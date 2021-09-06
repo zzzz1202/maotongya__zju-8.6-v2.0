@@ -1,0 +1,18 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+
+  内容:
+    - 图文:
+        图片: https://static.cleword.cn/images/7qTjhgfT2hmjsEIXDfZ4C.png
+        文本: |
+          ## 欢迎来到
+          ### 「创新设计前沿」课程
+          点击屏幕进入下一页
+  
+    #B1-1 
+    - 图片: https://static.cleword.cn/uploads/34a98236/vn-1QYe8-HEwj3bm6_UdY.png
+        
+        
+    - 跳转: 01过渡1
